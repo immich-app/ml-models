@@ -175,6 +175,17 @@ REC_MODELS = {
         affine_scales=13,
         pool_affines=1,
     ),
+    ("PP-OCRv5", "arabic", "mobile"): RecSource(
+        "onnx/PP-OCRv5/rec/arabic_PP-OCRv5_rec_mobile.onnx",
+        "c1192e632d0baa9146ae5b756a0e635e3dc63c1733737ebfd1629e87144e9295",
+        affine_folds=40,
+        layernorms=5,
+        shape_domains=1,
+        qkv_unpacks=2,
+        gelus=0,
+        affine_scales=13,
+        pool_affines=1,
+    ),
     ("PP-OCRv6", "ch", "tiny"): RecSource(
         "onnx/PP-OCRv6/rec/PP-OCRv6_rec_tiny.onnx",
         "e16e242de5937ad92609223f19bc2aff3727ee40b095f996907c24749bad251b",
