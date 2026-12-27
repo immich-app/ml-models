@@ -21,6 +21,8 @@ models:
   - name: 'CH__PP-OCRv5_server'
     source: 'paddle'
     runner: 'pokedex-huge'
+  - name: 'ARABIC__PP-OCRv5_mobile'
+    source: 'paddle'
   - name: 'EL__PP-OCRv5_mobile'
     source: 'paddle'
   - name: 'EN__PP-OCRv5_mobile'
